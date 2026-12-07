@@ -25,7 +25,7 @@
 </p>
 
 * 🧠 **Research Interests:** Reinforcement Learning, Deep Learning, Machine Learning, Stochastic Processes, and Cyber-Physical Systems (but still looking for cool new subjects!).
-* 🚀 **Current Focus:** Research on Inverse Reinforcement Learning (IRL) and Inverse Inference.
+* 🚀 **Current Focus:** Working on autonomous driving of a rover.
 * ⚡ **Fun Fact:** When I'm not training models, I'm probably training in the gym, playing the One Piece TCG, or playing video games.
 
 <!-- What I code with/What is my tech stack -->
